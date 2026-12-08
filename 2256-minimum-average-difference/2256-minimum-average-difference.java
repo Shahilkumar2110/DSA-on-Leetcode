@@ -6,7 +6,9 @@ class Solution {
         for(int i=0;i<n;i++){
             total+=nums[i];
         }
-        long[] result={Long.MAX_VALUE,-1};
+        // long[] result={Long.MAX_VALUE,-1};
+        long mindiff=Long.MAX_VALUE;
+        int result=-1;
         long sum=0;
 
         for(int i=0;i<n;i++){
@@ -15,14 +17,14 @@ class Solution {
             long second=i==n-1?0:(total-sum)/(n-i-1);
             long diff=Math.abs(first-second);
 
-            if(result[0]>diff){
-                result[0]=diff;
-                result[1]=i;
+            if(mindiff>diff){
+                mindiff=diff;
+                result=i;
             }
 
         }
 
-        return (int)result[1];
+        return result;
 
 
 
