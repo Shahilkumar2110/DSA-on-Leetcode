@@ -1438,4 +1438,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0856-score-of-parentheses](https://github.com/Shahilkumar2110/DSA-on-Leetcode/tree/master/0856-score-of-parentheses) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/Shahilkumar2110/DSA-on-Leetcode/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
