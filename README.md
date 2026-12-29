@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3689-maximum-total-subarray-value-i](https://github.com/Shahilkumar2110/DSA-on-Leetcode/tree/master/3689-maximum-total-subarray-value-i) |
 | [3834-merge-adjacent-equal-elements](https://github.com/Shahilkumar2110/DSA-on-Leetcode/tree/master/3834-merge-adjacent-equal-elements) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Shahilkumar2110/DSA-on-Leetcode/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Shahilkumar2110/DSA-on-Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement](https://github.com/Shahilkumar2110/DSA-on-Leetcode/tree/master/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement) |
 | [4067-longest-subarray-with-restricted-pair-sums](https://github.com/Shahilkumar2110/DSA-on-Leetcode/tree/master/4067-longest-subarray-with-restricted-pair-sums) |
 | [4068-maximize-meeting-earnings-with-idle-gaps](https://github.com/Shahilkumar2110/DSA-on-Leetcode/tree/master/4068-maximize-meeting-earnings-with-idle-gaps) |
@@ -955,6 +956,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1871-jump-game-vii](https://github.com/Shahilkumar2110/DSA-on-Leetcode/tree/master/1871-jump-game-vii) |
 | [2256-minimum-average-difference](https://github.com/Shahilkumar2110/DSA-on-Leetcode/tree/master/2256-minimum-average-difference) |
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/Shahilkumar2110/DSA-on-Leetcode/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Shahilkumar2110/DSA-on-Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Linked List
 |  |
 | ------- |
